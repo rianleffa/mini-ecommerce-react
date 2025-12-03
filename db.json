@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "nome": "Produto 1",
+      "descricao": "Desc 1",
+      "preco": 99.9,
+      "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+      "estoque": 5
+    },
+    {
+      "id": 2,
+      "nome": "Produto 2",
+      "descricao": "Desc 2",
+      "preco": 59.9,
+      "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+      "estoque": 0
+    },
+    {
+      "nome": "imagem 03 ",
+      "descricao": "png",
+      "preco": 343,
+      "imagem": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80",
+      "estoque": 43,
+      "id": 3
+    }
+  ]
+}
